@@ -1,0 +1,11 @@
+﻿flask
+pymongo
+flask-login
+email_validator
+torch
+torchvision
+pillow
+opencv-python-headless
+requests
+scikit-learn
+matplotlib
